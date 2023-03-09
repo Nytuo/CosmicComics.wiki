@@ -25,6 +25,46 @@ The server is attached to the program, so the server close when you close the wi
 2. Install the application by opening the installer.<br>
 3. Open the application like any other.<br>
 
+## Docker
+*I'm Docker, Server/Browser relations. And you are ?*
+
+Installation difficulty: 
+
+1. Install Docker and Docker Compose following these tutorials:
+- https://docs.docker.com/compose/install/
+- https://docs.docker.com/engine/install/
+
+You can also use the Docker Desktop application but I will not cover it on this tutorial.
+
+2. After installing Docker create a file somewhere (on it own folder) named docker-compose.yml and paste the following into it
+```yml
+version: "3.0"
+services:    
+  cosmiccomics:
+    image: nytuo/cosmic_comics:2.0.0 #Modify the image with the latest version
+    container_name: cosmiccomics
+    command: npm run serv
+    volumes:
+      # Add here all the path of the folders you want to find on the Cosmic Comics's Docker server.
+      - /path/to/library/on/pc:/path/to/library/on/docker
+      # Don't touch the following
+      - .:/usr/app
+      - /usr/app/node_modules
+    ports:
+      - 4696:4696 # Change the port by the one you wanted to use on your computer. The right port is the host one, the left one is the docker one (which needs to be exactly the one configured on Cosmic Comics)
+    restart: unless-stopped
+```
+
+3. Run the following command in the folder you have created the docker-compose.yml
+```bash
+docker-compose up -d
+```
+Note: You may need to run it as root user on Linux.
+4. The server is running, on your favorite browser just go to ```http://localhost:4696``` and voilà!
+If you modified the ports on the docker-compose file adapt your URL port to it.
+Make sure, on the first time setup, to enter the correct port (4696 by default or the docker port if you changed it). 
+Unless your installation will be broken and you will need to delete the Docker container (```docker container rm cosmiccomics``` and rerun the ```docker-compose up -d``` command. (A solution to edit the configuration file exist but needs more commands)
+
 ## Script
 *This is where the fun begins.*
 
