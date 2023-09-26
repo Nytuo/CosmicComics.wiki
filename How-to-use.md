@@ -75,9 +75,13 @@ This files are located in the root folder of the server (near the `server.js` fi
 
 Here is the template of the `.env` file:
 ```bash
+#API Keys
 GBOOKSAPIKEY=""
 MARVEL_PRIVATE_KEY=""
 MARVEL_PUBLIC_KEY=""
+
+#Features Flags
+ENABLE_REACT_ROUTER="true"
 ```
 
 ## Files and Folders Structure
@@ -130,8 +134,8 @@ You can bookmark as many pages as you want directly from the reader. All the boo
 
 ## Reader
 
-The reader is a tought one.   
+The reader is a tough one.   
 When the reader loads, the book is extracted in background and when ready, the page shows up.   
-You can navigate via the buttons in the bottom, the directionnal arrows and the left/right arrow on-screen.   
-All the other options available can be find on the topbar.    
+You can navigate via the buttons in the bottom, the directional arrows and the left/right arrow on-screen.   
+All the other options available can be find on the top-bar.    
 Some options are rotations, zooms, magnifier, auto align and the bookmark toggle.
