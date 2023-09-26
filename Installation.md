@@ -109,23 +109,4 @@ If you want to close the server press CTRL+C in the terminal or close the window
 
 Installing difficulty: 😭
 
-Wow, you must be a developer to go this far...<br/>
-### pre-requisite
-- Git
-- Node.js
-- NPM (included in Node.js for Windows)
-- Python (for compiling some Node.js modules)
-- Visual Studio Build Tools (for compiling some Node.js modules) (for windows)
-- make (for Linux)
-- Build-essential (for ubuntu)
-- dev tools (for arch-based distros)
-- A terminal
-- A browser
- 
-Assuming you have all the prerequisites installed, clone the repository in a new directory with Git:<br/>
-`git clone https://github.com/Nytuo/Cosmic-Comics.git`
-
-Then install the dependencies with 
-`npm install --production`.<br/>
-Then run the app with `node server.js`.<br/>
-You will have access to all the features of the app, directly in your browser.
+See the [contribution guidelines](https://github.com/Nytuo/CosmicComics/docs/CONTRIBUTING.md)
