@@ -65,7 +65,7 @@ If you modified the ports on the docker-compose file adapt your URL port to it.
 Make sure, on the first time setup, to enter the correct port (4696 by default or the docker port if you changed it). 
 Unless your installation will be broken and you will need to delete the Docker container (```docker container rm cosmiccomics``` and rerun the ```docker-compose up -d``` command. (A solution to edit the configuration file exist but needs more commands)
 
-## Script
+## Script (deprecated)
 *This is where the fun begins.*
 
 Installing difficulty: 🙂
