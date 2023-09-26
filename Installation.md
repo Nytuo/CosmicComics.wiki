@@ -1,10 +1,12 @@
 # Installation
 
+CosmicComics is divided in two parts : a server and a web interface. In most case you install both, but you can choose to just install server or web interface if you want to.
+
 You can get Cosmic Comics from Github of course, but you can also get it from the Microsoft Store (Windows), the SnapCraft store (Linux), and the Flathub store (Linux). These versions use Electron.
 
 If you want PDF support, you will need to install both [ImageMagick](https://imagemagick.org/script/download.php) and its dependency [GhostScript](https://ghostscript.com/releases/gsdnld.html).
 
-## Stores
+## Stores (All in one)
 
 <a href="https://www.microsoft.com/store/apps/9NFN9CG8TGP7?cid=storebadge&ocid=badge" ><img src="https://developer.microsoft.com/store/badges/images/English_get-it-from-MS.png" alt='English badge' width="284" height="auto" /></a>
 
@@ -12,7 +14,7 @@ If you want PDF support, you will need to install both [ImageMagick](https://ima
   <img alt="Get it from the Snap Store" src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg"  width="284"; height"auto"/>
 </a>
 
-## Electron
+## Electron (All in one)
 *I’m just a simple man, trying to make my way into the universe.*
 
 Installation difficulty: 😴
@@ -25,7 +27,7 @@ The server is attached to the program, so the server close when you close the wi
 2. Install the application by opening the installer.<br>
 3. Open the application like any other.<br>
 
-## Docker
+## Docker (Server only)
 *I'm Docker, Server/Browser relations. And you are ?*
 
 Installation difficulty: 
@@ -104,7 +106,7 @@ If you want to close the server press CTRL+C in the terminal or close the window
 7. When prompted for the beta version say 'no' until you want to get the latest features but stuff may break.<br>
 8. The server launches automatically when all it's done<br>
 
-## Cloning
+## Cloning (depends on the repo you're cloning)
 *UNLIMITED POWER!!*
 
 Installing difficulty: 😭
