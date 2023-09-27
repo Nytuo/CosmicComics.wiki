@@ -106,9 +106,72 @@ If you want to close the server press CTRL+C in the terminal or close the window
 7. When prompted for the beta version say 'no' until you want to get the latest features but stuff may break.<br>
 8. The server launches automatically when all it's done<br>
 
-## Cloning (depends on the repo you're cloning)
+## Cloning
 *UNLIMITED POWER!!*
 
 Installing difficulty: 😭
 
-See the [contribution guidelines](https://github.com/Nytuo/CosmicComics/docs/CONTRIBUTING.md)
+### Prerequisite
+
+- Git
+- Node.js (18)
+- NPM (included in Node.js for Windows)
+- Python (for compiling some Node.js modules)
+- Visual Studio Build Tools (for compiling some Node.js modules) (for windows)
+- make (for Linux)
+- Build-essential (for ubuntu)
+- dev tools (for arch-based distros)
+- A terminal
+- A browser
+
+### Steps
+
+1. Clone the repo
+
+   ```sh
+   git clone https://github.com/Nytuo/CosmicComics
+   ```
+2. Install Node modules via NPM or YARN
+   ```sh
+   npm install
+   ```
+   or 
+   ```sh
+   yarn install
+   ```
+3. Launch the script to get the last version of the Back and Front End (BFE)
+   ```sh
+   npm run get-bfe
+   ```
+   or 
+   ```sh
+   yarn get-bfe
+   ```
+4. Relaunch the install of Node modules to get the Back-end ones
+   ```sh
+   npm install
+   ```
+   or 
+   ```sh
+   yarn install
+   ```
+5. a. Start electron with update the BFE at each launch
+   ```sh
+   npm run start
+   ```
+   or 
+   ```sh
+   yarn start
+   ```
+   b. Start electron without updating the BFE each time
+   ```sh
+   npm run no-update
+   ```
+   or 
+   ```sh
+   yarn no-update
+   ```
+
+6. The app will start the server and the interface in parallel.
+
+For more info, please see the [contribution guidelines](https://github.com/Nytuo/CosmicComics/blob/main/docs/CONTRIBUTING.md)
