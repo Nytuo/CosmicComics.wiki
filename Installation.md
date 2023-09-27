@@ -174,4 +174,4 @@ Installing difficulty: 😭
 
 6. The app will start the server and the interface in parallel.
 
-For more info, please see the [contribution guidelines](https://github.com/Nytuo/CosmicComics/blob/main/docs/CONTRIBUTING.md)
+For more info, please see the [contribution guidelines](https://github.com/Nytuo/CosmicComics/blob/master/docs/CONTRIBUTING.md)
