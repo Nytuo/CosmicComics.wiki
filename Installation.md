@@ -49,6 +49,7 @@ services:
     volumes:
       # Add here all the path of the folders you want to find on the Cosmic Comics's Docker server.
       - /path/to/library/on/pc:/path/to/library/on/docker
+      - /path/to/config/on/pc:/home/node/.config/CosmicComics/CosmicData # This is the path to the config folder containing the profiles       and .env file.
       # Don't touch the following
       - .:/usr/app
       - /usr/app/node_modules
