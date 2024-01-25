@@ -7,16 +7,9 @@ This guide will show you how to configure CosmicComics and how to use it afterwa
 When you open CosmicComics for the very first time, there is no account, so you will be prompted to create your first account.   
 They're no **ADMIN** account, all accounts share the same rights.
 
-You will be prompted to enter a username and password, as well as the port for the server.
+You will be prompted to enter a username and password (optional).
 
-The port modification is made if you want to change the server port according to your need.
-
-*Be sure to get the right port for your server configuration, unless you could break everything*   
-
-*By default the port is **4696***.
-
-![image-1](https://github.com/Nytuo/CosmicComics/assets/34894524/0ccc4d5b-79ab-4d81-bf80-f263dfbc31dd)
-
+![image](https://github.com/Nytuo/CosmicComics/assets/34894524/7e37c333-b3ee-49c9-bd4a-34431dc2cec1)
 ## Connect to an account
 
 Once on the connection page, you will have a list of accounts available on the server, select the one you want and, if one is set, the password for the account you want to login.
