@@ -1,17 +1,14 @@
 # Updating
 
-This page will help you on updating Cosmic Comics
+> [!NOTE]  
+> If you got Cosmic Comics from a third-party store (Microsoft Store, Snapcraft, Flathub), please update via the corresponding front-store.
 
-## Store
-If you got Cosmic Comics from a third-party store (Microsoft Store, Snapcraft, flathub), the update process depends on them.
+When an update becomes available, a dialog will appear letting you know a newer version is available for you to download;
+You will see the changes-log, the date and version associated with it.
 
-## Electron
-Electron has 2 update systems.
-The first one gets the latest version of the "master" branch each time you launch Cosmic Comics. That's why you are always up to date.
-The second one is for updating Electron, such as the modules, chromium version, and Node. This second update is set to be downloaded and installed automatically by Electron (you may receive a notification about the update).
+You can either download the update that will also install it right away (restarting the app) or skip it to stay on your actual version.
+We do not enforce you to update, you will just not have all the cool new features.
 
-## Script
-The script version will automatically update and get the latest version from the "master" branch.
+![CleanShot 2026-03-01 at 12 24 57@2x](https://github.com/user-attachments/assets/2391b7ff-9eb6-4e3a-b7c8-d654d321f30e)
 
-## Cloning
-You will have to perform a git fetch and git pull manually and, if modules are updated since the last time, an npm install/ npm rebuild.
+![CleanShot 2026-03-01 at 12 30 17@2x](https://github.com/user-attachments/assets/85518ce0-b8eb-4876-9d44-01d3d2a18467)
