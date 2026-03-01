@@ -1,134 +1,91 @@
-# How to use
+# Cosmic Comics User Guide
 
-This guide will show you how to configure CosmicComics and how to use it afterwards.
+Welcome to the official documentation for **Cosmic Comics**. This guide will help you set up your library, manage your metadata, and master the advanced viewer features.
 
-## Configure the server (First-time setup)
+---
 
-When you open CosmicComics for the very first time, there is no account, so you will be prompted to create your first account.   
-They're no **ADMIN** account, all accounts share the same rights.
+## Table of Contents
+1. [Initial Setup](#-1-initial-setup)
+2. [Library Management](#-2-library-management)
+3. [Metadata & Discovery](#-3-metadata--discovery)
+4. [Integrated Downloaders](#-4-integrated-downloaders)
+5. [The Reading Experience](#-5-the-reading-experience)
+6. [Tracking Progress](#-6-tracking-progress)
 
-You will be prompted to enter a username and password (optional).
+---
 
-![image](https://github.com/Nytuo/CosmicComics/assets/34894524/7e37c333-b3ee-49c9-bd4a-34431dc2cec1)
-## Connect to an account
+## 1. Initial Setup
 
-Once on the connection page, you will have a list of accounts available on the server, select the one you want and, if one is set, the password for the account you want to login.
+### Additional Libraries
+Upon the first launch, Cosmic Comics may require **2 additional downloads**. This includes the PDFium library for PDF readings and the **Local AI model** used for the Guided Reading Mode. Ensure you have an active internet connection for this one-time setup.
 
-![image-2](https://github.com/Nytuo/CosmicComics/assets/34894524/3836ff8d-8434-45d9-a2e7-07bcbbedc91a)
+### Settings & Configuration
+Access the **Settings** panel to customize your experience:
+* **Appearance:** Change the color theme and application language.
+* **API Credentials:** Input your credentials for third-party services (Google Books, Anilist, Metron, etc.) to enable automated metadata fetching.
 
-## Customization
+---
 
-### Modify the languages
+## 2. Library Management
 
-In case you want to change the language of the app, you can modify it under the **settings**.
+### Adding Content
+Cosmic Comics supports a wide array of formats including **CBR, CBZ, PDF, EPUB,** and raw image folders (PNG, JPG).
 
-### Modify the themes
+* **Scanning Paths:** Define specific folders on your disk. The app will automatically scan these paths to discover new archives and folders.
+* **Open Single File:** Use this option to view a comic without importing it permanently into your database.
 
-CosmicComics offers some themes to customize your experience, you can switch them under the **settings**.
+### Fixing Mismatches
+If a comic is incorrectly identified during the scan:
+1. Navigate to the entry.
+2. Select **Rematch**.
+3. Choose the correct series from the search results provided by the connected APIs.
 
-![image-3](https://github.com/Nytuo/CosmicComics/assets/34894524/d79f7822-86ad-444a-9ce7-fcf0136f58eb)
+---
 
-### Customize account
+## 3. Metadata & Discovery
 
-You can modify your account by clicking under your avatar and select `Modify Account`. On this page you can modify your username, password, avatar, download your database and delete your account.
+### Entry Details
+Each entry in your library provides a deep dive into the book's history:
+* **Credits:** View characters and staff (authors/artists).
+* **Relations:** See related issues, volumes, and series.
+* **Placeholders:** For supported APIs, the app displays placeholders for missing volumes, helping you complete your collection.
 
-![image-4](https://github.com/Nytuo/CosmicComics/assets/34894524/9355df19-a3f8-4fef-aa3e-953fd406b239)
+### Manual Editing
+You can manually edit any entry. If the automated data isn't perfect, use the **Manual Edit** mode to change titles or descriptions, or trigger a **Metadata Refresh** from a specific API (like Open Library or Metron).
 
-## API
+---
 
-This is the most complicated part because you will need some third-party API keys on some APIs.  
-CosmicComics use APIs to get information about your books, this is required only for some APIs.
+## 4. Integrated Downloaders
 
-### Supported APIs
-This is the list of current supported APIs
-- Anilist (No key needed)
-- OpenLibrary (No key needed)
-- Marvel (Need keys)
-- Google Books (Need keys)
-- Manual (well, you're in charge for this one)
+Access your favorite subscription services and web sources directly within the app.
 
-### Getting API keys
-#### Marvel
-Head towards : 
-https://developer.marvel.com/account   
-Create an account and register to get an API key.   
-Once done, insert the API key inside the `.env` file
+* **Supported Services:** Marvel Unlimited, DC Infinite, Viz, MangaDex, and GetComics.
+* **Authentication:** Requires valid credentials and, in some cases, an active subscription to the provider.
+* **Search:** Use the integrated search bar to find specific series or browse the "New" section of each provider.
 
-#### Google Books
-Create a new project at https://console.cloud.google.com/ with wathever name you want.
-Now, head to https://console.cloud.google.com/apis/credentials and like the image below, add Books API.  
-Get your keys and fill them in the `.env` file.
-![image](https://github.com/Nytuo/CosmicComics/assets/34894524/c77678c0-3498-4142-9c4a-762cbf7759ad)
+---
 
-### Setup the env variables
-For the APIs which need keys to work, you will need to find or create a file called `.env`.   
-In some case you will find the `.env.sample` which contains the template, just rename it to `.env`.
+## 5. The Reading Experience
 
-This files are located in the root folder of the server (near the `server.js` file).
+The viewer is designed for every type of comic reader.
 
-Here is the template of the `.env` file:
-```bash
-#API Keys
-GBOOKSAPIKEY=""
-MARVEL_PRIVATE_KEY=""
-MARVEL_PUBLIC_KEY=""
+### Viewer Options
+* **Manga Mode:** Right-to-left page turning.
+* **Webtoon Mode:** Vertical continuous scrolling.
+* **Double Page:** View spreads; includes a **Blank First Page** toggle to fix offset issues.
+* **Guided Reading:** An AI-powered mode that automatically pans and zooms through panels.
+* **Visual Aids:** Includes a **Magnifier**, **Sidebar Image Explorer**, and **Auto Background Color** (matches the UI to the page edges).
 
-#Features Flags
-ENABLE_REACT_ROUTER="true"
-```
+---
 
-## Files and Folders Structure
+## 6. Tracking Progress
 
-In order to get the API detect the right series and books inside it, you will need to respect the following folder structure : 
---> Serie name (year)
-    --> Book name (year)
-    --> Book name (year)
-    --> Book name (year)
-    --> etc...
---> Serie name (year)
-    --> Book name (year)
-    --> Book name (year)
-    --> etc...
---> etc...
+Never lose your place again. 
 
-## Add library
+* **Continue Reading:** A dedicated list on the dashboard showing books you are currently reading.
+* **Status Toggles:** Mark books as **Read**, **Unread**, or **Reading**.
+* **Favorites & Ratings:** Organize your top-tier comics by adding them to your Favorites or giving them a star rating.
 
-CosmicComics organize your collection of books in Libraries. You can create as many as you want, they relies on their own API.
+---
 
-A library is composed of the name, the path of the folder to look inside on the server and of course what's API to use.
-
-Once created, you can enter it.
-
-The first time can take a couple of minutes because the server looks inside the location for your books and will call the related API to get the information from.
-
-![image-5](https://github.com/Nytuo/CosmicComics/assets/34894524/bdaae02c-b0f0-4b1e-9ce9-cc589288255f)
-![image-6](https://github.com/Nytuo/CosmicComics/assets/34894524/1a8ca9c6-d9bc-466c-a8ee-83656c9a3fd4)
-
-## Modify Library
-
-You can modify a library by clicking on the three dots near it on the sidebar and then select `Modify Library`.
-
-You can change all of what you have previously set in this panel.
-![image-7](https://github.com/Nytuo/CosmicComics/assets/34894524/eaa4a18f-ed22-43bb-bcdb-edc26225f1d9)
-
-## Series functionalities
-
-For some APIs you will have access to the series, which contains the books.  
-The page will provide some information about the serie itself. Information like description, staffs, characters, variants and of course the books themself.   
-Some actions are possible, like play the next book in the list, modify the information set the status for all the book in the series, etc... 
-
-## Books functionalities
-
-Like the series, the book page will provide the book information with nearly the same features than the series.
-
-## Bookmarks
-
-You can bookmark as many pages as you want directly from the reader. All the bookmarks are accessible from the navigation menu on the collectionner.
-
-## Reader
-
-The reader is a tough one.   
-When the reader loads, the book is extracted in background and when ready, the page shows up.   
-You can navigate via the buttons in the bottom, the directional arrows and the left/right arrow on-screen.   
-All the other options available can be find on the top-bar.    
-Some options are rotations, zooms, magnifier, auto align and the bookmark toggle.
+> **Note:** For API-related issues, please check your "API Credentials" in the settings to ensure your tokens are still valid.
