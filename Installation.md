@@ -17,3 +17,10 @@ You can get Cosmic Comics from Github of course, but you can also get it from th
 4. At launch the app will ask you to download some (optional) dependencies like :
    - PDFium - for PDF support
    - A custom AI model - Runs locally for the guided reading (Smart Panel), this is for manga and comics only.
+
+## MacOS Troubleshooting
+### Launching on MacOS
+Since I do not posses a Apple Developper Account, the app is not signed, therefore you may need to allow it in System Preferences > Security & Privacy > General and / or if macos tells you the app is damaged and cannot be opened, open a terminal and run:
+```bash
+xattr -d com.apple.quarantine /Applications/CosmicComics.app
+```
