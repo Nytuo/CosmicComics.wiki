@@ -101,6 +101,31 @@ The viewer is designed for every type of comic reader.
 ![CleanShot 2026-03-01 at 13 27 18@2x](https://github.com/user-attachments/assets/6b0b32a5-fd75-4c9e-b1a2-1900edca7a29)
 ![CleanShot 2026-03-01 at 13 28 30@2x](https://github.com/user-attachments/assets/60ba74fa-1b41-40aa-91ec-da55f5b53c80)
 
+### Optimizing Guided Reading Performance
+
+The **Guided Reading** feature utilizes AI to automatically detect panels in your books. To ensure your privacy, all processing is done **100% locally** on your device. However, AI detection is a resource-heavy task, and performance depends significantly on your hardware.
+
+#### Hardware Support & Performance
+
+By default, the AI runs on your **CPU**. This is the most demanding method and may cause system lag or slow processing times. For a smoother experience, the app supports hardware acceleration on specific systems:
+
+| Platform | Support Type | Performance |
+| :--- | :--- | :--- |
+| **Apple Mac** | **Apple Neural Engine** | **Fast:** Automatically detected and used on supported Mac hardware. |
+| **Windows/Linux** | **NVIDIA CUDA** | **Fastest:** Requires an NVIDIA GPU and manual setup (see below). |
+| **AMD Systems** | **CPU Only** | **Standard:** AMD GPUs are not currently supported by our AI dependencies. |
+
+#### How to Enable NVIDIA GPU Acceleration (Windows & Linux)
+
+If you have an NVIDIA graphics card, you can significantly reduce processing time and system load by following these steps:
+
+1. **Install CUDA Runtimes:** Ensure you have the official NVIDIA CUDA runtimes installed on your system.
+2. **Download the CUDA Version:** Go to the **GitHub Releases** section and download the specific CUDA custom version of the app.
+3. **Run the App:** The app will now offload the panel detection tasks to your GPU rather than your CPU.
+
+> [!TIP]
+> **Using a Mac?** You don't need to do anything! If your Mac has a Neural Engine, the app will automatically detect it and use it to speed up the process.
+
 ---
 
 ## 6. Tracking Progress
